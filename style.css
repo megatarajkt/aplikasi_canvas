@@ -1,0 +1,162 @@
+.editor-layout {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 24px auto;
+  max-width: 1400px;
+}
+
+
+.center-panel {
+  flex: 1;
+  min-width: 760px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+#canvasContainer {
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 16px;
+  border: 2px dashed #cfcfcf;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.03);
+}
+
+
+
+.right-panel .controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.text-style {
+  display: flex;
+  gap: 8px;
+}
+
+.text-style button {
+  flex: 1;
+  background: #f1f1f1;
+  color: #333;
+  border-radius: 8px;
+}
+
+.text-style button.selected {
+  background: #2196F3;
+  color: #fff;
+}
+
+
+.download-btn {
+  margin-top: 16px;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4CAF50, #43A047);
+  box-shadow: 0 8px 20px rgba(76,175,80,0.35);
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .editor-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .center-panel {
+    min-width: unset;
+  }
+}
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+    max-width: 420px;
+  }
+
+.left-panel,
+.right-panel {
+  width: 300px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+
+.right-panel .controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.right-panel label {
+  font-weight: 600;
+  font-size: 13px;
+  color: #333;
+}
+
+.right-panel input,
+.right-panel select,
+.right-panel button {
+  width: 100%;
+}
+
+.download-btn {
+  margin-top: 12px;
+  padding: 10px;
+  font-size: 15px;
+}
+
+.background-options {
+  background: #ffffff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  margin-bottom: 14px;
+  gap: 16px;
+}
+
+.template-section {
+  padding: 0;
+  border: none;
+  box-shadow: none;
+}
+
+/* === TEMPLATE PREVIEW FIX === */
+.template-gallery {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+
+.template-item {
+  width: 70px;
+  height: 70px;
+  flex-shrink: 0;
+}
+
+.template-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #f3f3f3;
+  border-radius: 8px;
+}
+
